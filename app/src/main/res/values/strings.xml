@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ActivityLifecycle</string>
+    <string name="title">Activity Lifecycle</string>
+    <string name="hint">Откройте Logcat и отфильтруйте по тегу ActivityLifecycle</string>
+</resources>
